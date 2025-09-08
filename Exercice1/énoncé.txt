@@ -1,0 +1,9 @@
+la foncton 'surprise' est une chaine de carathère qui renverras une réponse forcément en True ou False.
+elle nous dit que si la longeur de la chaine de carathère s est inférieur a 1 alors elle doit nous retourner a false.
+Ensuite elle doit retourner a la fonction surprise_annexe qui contient la chaine de carathère contenant 0 ou la chaine de carathère de la fonction surprise contenant 1 
+
+la fonction surprise_annexe est une chaine de carathère qui contient des nombres telles que 1 2 4 6 8 16 32... et qui renvoie True ou False.
+elle nous dit que on retourne à 'a' et que il doit être inférieur ou égale à 'z' et que a doit etre supérieur ou égale à 'a' 
+ou que a doit etre inférieur ou égale à 'Z' et que doit étre supérieur ou égale à 'A'
+
+en gros ce code permet de définir une chaine de carathère qui contient les lettres de l'alphabet latin et si elle sont en majuscules ou en minuscules alors elle renvoit true 
